@@ -1,0 +1,97 @@
+{
+  "appDisplayName": "Investigations",
+  "appId": "1f135e42-c0d0-61d4-6936-28d47d4a74a6",
+  "buildEntryPoint": "index.html",
+  "buildPath": "dist",
+  "connectionReferences": {
+    "bfbe8984-42d7-cf76-8a02-67f428fb35a6": {
+      "dataSets": {
+        "https://contoso.sharepoint.com/sites/Quality": {
+          "dataSources": {
+            "inv_actions": {
+              "tableName": "INV_Actions"
+            },
+            "inv_analysis": {
+              "tableName": "INV_Analysis"
+            },
+            "inv_answers": {
+              "tableName": "INV_Answers"
+            },
+            "inv_causes": {
+              "tableName": "INV_Causes"
+            },
+            "inv_contacts": {
+              "tableName": "INV_Contacts"
+            },
+            "inv_custody": {
+              "tableName": "INV_Custody"
+            },
+            "inv_decisions": {
+              "tableName": "INV_Decisions"
+            },
+            "inv_evidence": {
+              "tableName": "INV_Evidence"
+            },
+            "inv_incidents": {
+              "tableName": "INV_Incidents"
+            },
+            "inv_leads": {
+              "tableName": "INV_Leads"
+            },
+            "inv_library": {
+              "tableName": "INV_Library"
+            },
+            "inv_people": {
+              "tableName": "INV_People"
+            },
+            "inv_plan": {
+              "tableName": "INV_Plan"
+            },
+            "inv_statements": {
+              "tableName": "INV_Statements"
+            },
+            "inv_timeline": {
+              "tableName": "INV_Timeline"
+            },
+            "reportingform": {
+              "tableName": "Reporting form"
+            }
+          }
+        }
+      },
+      "dataSources": [
+        "inv_incidents",
+        "inv_library",
+        "inv_answers",
+        "inv_people",
+        "inv_contacts",
+        "inv_plan",
+        "inv_decisions",
+        "inv_analysis",
+        "inv_actions",
+        "inv_leads",
+        "reportingform",
+        "inv_evidence",
+        "inv_custody",
+        "inv_statements",
+        "inv_timeline",
+        "inv_causes",
+        "sharepointonline"
+      ],
+      "displayName": "SharePoint",
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+    },
+    "bfba5139-d019-585d-45ac-acf1580fccb5": {
+      "dataSets": {},
+      "dataSources": [
+        "office365users"
+      ],
+      "displayName": "Office 365 Users",
+      "id": "/providers/Microsoft.PowerApps/apis/shared_office365users"
+    }
+  },
+  "description": "Runs health and safety investigations from first report to file closure, kept in the INV_ lists on the Quality site.",
+  "environmentId": "3aac69e1-4c09-2173-bd61-7903d5a83af6",
+  "repositoryId": "330e153d-cc75-0435-bb12-792eb80c4240",
+  "version": "0.0"
+}
